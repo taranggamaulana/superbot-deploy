@@ -1,0 +1,30 @@
+{
+  "name": "superbot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@distube/ytdl-core": "^4.16.12",
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^7.0.0-rc13",
+    "axios": "^1.17.0",
+    "canvas": "^3.2.3",
+    "cheerio": "^1.2.0",
+    "ffmpeg-static": "^5.3.0",
+    "fluent-ffmpeg": "^2.1.3",
+    "jsllm7": "^0.1.0",
+    "link-preview-js": "^3.2.0",
+    "moment-timezone": "^0.6.2",
+    "qrcode-terminal": "^0.12.0",
+    "sharp": "^0.34.5",
+    "tough-cookie": "^6.0.1",
+    "ytdl-core": "^4.11.5"
+  }
+}
